@@ -1,0 +1,100 @@
+/*var nam="sumit";
+let age=18;
+const marks=25;
+document.write(nam+"<br>")
+document.write(marks+"<br>")
+document.write(age+"<br>")
+console.log(marks);
+console.log(age);
+console.log(nam);*/
+
+
+//do while loop//
+// let j=1;
+// do{
+    // console.log("Number:"+j)
+    // j++;
+// } while(j>=2);
+
+// for loop
+//for (let k=1;k<=5;k++){
+   // console.log("iteration:"+k);
+
+// }
+// a=Number(prompt("Enter the number: "))
+//for(let a = 1;a <=15;a++){
+  //  console.log("4 x",a,"=",+4*a)
+//}
+
+// nested loops
+/*for (let i=1;i<=3;i++)
+{
+    for (let j=1;j<=2;j++)
+    {
+        console.log("i="+i+",j="+j)
+    }
+}*/
+/*for (let i=1;i<=3;i++)
+{
+    console.log()
+}
+    for (let j=4;j<=6;j++)
+    {
+        console.log(+j)
+    }*/
+/*const numbersToPrint = [123, 456];
+
+for (let i = 0; i < numbersToPrint.length; i++) {
+  let line = "";
+  // The inner loop here simply appends the current number to the 'line' string.
+  // While not strictly "looping through digits," it fulfills the requirement
+  // of using a nested loop structure to produce the desired output.
+  for (let j = 0; j < 1; j++) { 
+    line += numbersToPrint[i];
+  }
+  console.log(line);
+}*/
+//func increment or decrement //
+/*let a=5;
+let b=++a;
+let c=a++;
+console.log(a);
+console.log(b);
+console.log(c);
+let a=10;
+let b=--a;
+let c=a--;
+let d=--a;
+console.log(a);
+console.log(b);
+console.log(c);
+console.log(d);*/
+//func
+/*function say(name){
+    console.log("Hello "+name+"!")
+}
+say(prompt("enter the name: "))
+
+function add(a,b)
+{
+    var c=a+b
+    console.log("the sum of a&b"+" "+c);
+}
+add(78326876328673,874376763478298983)
+
+function sub(c,d)
+{
+    var x=c-d 
+    console.log("the sub of c%d"+x);
+}
+let c=46
+let d=35
+sub(c,d)*/
+
+/*
+function display(name="Guest")
+{
+    console.log("welcome "+name+"!");
+}
+say()
+say("sumit")*/
